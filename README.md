@@ -1,2 +1,2 @@
-# repository-code
+# code-repository
 javaScript、css、html...
